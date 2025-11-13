@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS ss04_bai1;
+USE ss04_bai1;
+CREATE TABLE IF NOT EXISTS employees (
+    employee_id INT PRIMARY KEY AUTO_INCREMENT,
+    firstName VARCHAR(50),
+    lastName VARCHAR(50)
+);
+
+ALTER TABLE employees
+ADD COLUMN HireDate DATE,
+ADD COLUMN Salary INT;
